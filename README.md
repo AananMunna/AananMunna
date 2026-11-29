@@ -1,73 +1,61 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Aanan Munna, Full Stack Developer" src="./assets/banner-light.svg" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img alt="Aanan Munna, Full Stack Developer. Open to remote roles." src="./assets/hero-light.svg" width="100%"></picture>
 
 <p align="center">
-  <a href="https://aanan-munna.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=safari&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/aanan-munna/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:aananmunna420@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://x.com/aanan_munna"><img alt="X" src="https://img.shields.io/badge/Follow-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://aanan-munna.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img alt="Portfolio" src="./assets/btn-portfolio-light.svg" height="42"></picture></a>
+  <a href="https://drive.google.com/file/d/17lmURlHIjW8VCMQNHw-ddDGYOg_t6iGM/view"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-resume-dark.svg"><img alt="Resume" src="./assets/btn-resume-light.svg" height="42"></picture></a>
+  <a href="https://www.linkedin.com/in/aanan-munna/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="./assets/btn-linkedin-light.svg" height="42"></picture></a>
+  <a href="mailto:aananmunna420@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><img alt="Email" src="./assets/btn-email-light.svg" height="42"></picture></a>
 </p>
 
-## About
+<br>
 
-I'm a full-stack developer from Kushtia, Bangladesh, building SaaS and full-stack web apps with **Next.js, TypeScript, Node.js and PostgreSQL**. I don't have a CS degree. I learned by building, breaking and fixing real projects.
-
-- **Previously:** Frontend Developer at [AL Jaami](https://aljaami.com.bd/) (Jul 2025 – Apr 2026)
-- **I care about:** what can break first, such as bad data, two people clicking at once, or a payment that only half works
-- **Open to:** remote full-stack and frontend roles (GMT+6)
+I'm a full-stack developer building SaaS and full-stack web apps with **Next.js, TypeScript, Node.js and PostgreSQL**. Most recently I was a Frontend Developer at [AL Jaami](https://aljaami.com.bd/) (Jul 2025 – Apr 2026). No CS degree: I learned by building, breaking and fixing real projects.
 
 ## Featured work
 
-### CourierGo: parcel delivery platform
+<a href="https://couriergo.vercel.app/"><img src="./assets/couriergo.webp" alt="CourierGo: parcel delivery platform" width="100%"></a>
 
-<a href="https://couriergo.vercel.app/"><img src="./assets/couriergo.webp" alt="CourierGo screenshot" width="100%"></a>
+### CourierGo · parcel delivery platform
+Book a parcel, assign a rider, track it to the door. I built the frontend and the backend: three role-based dashboards, public tracking, bKash and cash on delivery.
 
-Customers book parcels, admins assign riders, riders update delivery status, and anyone can track a parcel with its code. Built end to end.
+**[Live demo](https://couriergo.vercel.app/)** &nbsp;·&nbsp; [Case study](https://aanan-munna.netlify.app/projects/couriergo) &nbsp;·&nbsp; [Frontend](https://github.com/AananMunna/Courier-Logistics-Platform-Frontend) &nbsp;·&nbsp; [Backend](https://github.com/AananMunna/courier-logistics-platform-backend)
 
-- Role-based dashboards for customers, riders and admins
-- A strict delivery lifecycle, so a parcel can't skip a step or go backwards
-- Transaction-safe rider assignment, so two admins can't assign the same parcel
-- bKash payments and cash on delivery
+The part I'm proud of: a parcel can only move forward through valid states, and two admins can't assign the same one.
 
-`Next.js` `TypeScript` `Express` `PostgreSQL` `Prisma` `Redis`
+```mermaid
+flowchart LR
+  A([Pending]) --> B([Assigned]) --> C([Picked up]) --> D([In transit]) --> E([Out for delivery]) --> F([Delivered])
+  E --> G([Failed])
+```
 
-**[Live demo](https://couriergo.vercel.app/)** · [Frontend code](https://github.com/AananMunna/Courier-Logistics-Platform-Frontend) · [Backend code](https://github.com/AananMunna/courier-logistics-platform-backend) · [Case study](https://aanan-munna.netlify.app/projects/couriergo)
+<br>
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>Eqrah</h3>
-      <p>Multi-tenant school management SaaS. I owned major frontend modules: students, fee collection, ID cards, certificates and bulk documents.</p>
-      <p><sub>Next.js · TypeScript · Redux · Ant Design</sub></p>
-      <p><a href="https://aanan-munna.netlify.app/projects/eqrah">Case study</a> · <sub>company code is private</sub></p>
+    <td width="50%" valign="top">
+      <a href="https://aanan-munna.netlify.app/projects/eqrah"><img src="./assets/eqrah.webp" alt="Eqrah school management platform" width="100%"></a>
+      <h3>Eqrah · school management SaaS</h3>
+      <p>Multi-tenant. I owned major frontend modules: students, fee collection, ID cards, certificates and bulk documents.</p>
+      <p><a href="https://aanan-munna.netlify.app/projects/eqrah"><b>Case study</b></a> &nbsp;·&nbsp; Company project, code is private</p>
     </td>
-    <td width="33%" valign="top">
-      <h3>RentNest</h3>
-      <p>Rental marketplace for tenants, landlords and admins, with a request lifecycle and Stripe payments verified by webhooks.</p>
-      <p><sub>Next.js · Express · PostgreSQL · Prisma · Stripe</sub></p>
-      <p><a href="https://github.com/AananMunna/rent-nest-frontend">Frontend</a> · <a href="https://github.com/AananMunna/rent-nest-backend">Backend</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Mohidul</h3>
-      <p>Portfolio for a UI/UX designer, with case study pages, restrained motion and a strong visual hierarchy.</p>
-      <p><sub>Next.js · TypeScript · Tailwind · Framer Motion</sub></p>
-      <p><a href="https://mohidul.me/">Live site</a> · <a href="https://aanan-munna.netlify.app/projects/mohidul">Case study</a></p>
+    <td width="50%" valign="top">
+      <a href="https://mohidul.me/"><img src="./assets/mohidul.webp" alt="Mohidul designer portfolio" width="100%"></a>
+      <h3>Mohidul · designer portfolio</h3>
+      <p>Case study pages, restrained motion and a strong visual hierarchy, with the designer's work as the focus.</p>
+      <p><a href="https://mohidul.me/"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://aanan-munna.netlify.app/projects/mohidul">Case study</a></p>
     </td>
   </tr>
 </table>
 
+**RentNest** · rental marketplace with Stripe payments verified by webhooks. [Frontend](https://github.com/AananMunna/rent-nest-frontend) &nbsp;·&nbsp; [Backend](https://github.com/AananMunna/rent-nest-backend)
+
 ## Tech stack
 
-<table>
-  <tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS" height="40"></td></tr>
-  <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" height="40"></td></tr>
-  <tr><td><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,redis" alt="PostgreSQL, MongoDB, Prisma, Redis" height="40"></td></tr>
-  <tr><td><b>Ship</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,firebase,figma" alt="Git, GitHub, Vercel, Netlify, Firebase, Figma" height="40"></td></tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Tech stack: Next.js, React, TypeScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis, auth, payments and deployment tools" src="./assets/stack-light.svg" width="100%"></picture>
 
-**Also:** React Query, shadcn/ui, JWT, NextAuth, Better Auth, Stripe, SSLCommerz, REST API design
+## How I work
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/principles-dark.svg"><img alt="Ask what can break first. Write boring code. Say it early." src="./assets/principles-light.svg" width="100%"></picture>
 
 ## Writing
 
@@ -75,16 +63,6 @@ Customers book parcels, admins assign riders, riders update delivery status, and
 - [Why parcels in CourierGo can't skip steps](https://aanan-munna.netlify.app/blog/parcels-cant-skip-steps)
 - [Don't trust the Stripe redirect: handling payments in RentNest](https://aanan-munna.netlify.app/blog/dont-trust-the-stripe-redirect)
 
-<!-- Optional: remove these comment markers to show your contribution streak.
-## Activity
+<br>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AananMunna&theme=transparent&hide_border=true" alt="GitHub streak">
-</p>
--->
-
----
-
-<p align="center">
-  <b>Got something to build?</b> <a href="mailto:aananmunna420@gmail.com">Let's talk.</a>
-</p>
+<a href="mailto:aananmunna420@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img alt="Got something to build? Let's talk." src="./assets/footer-light.svg" width="100%"></picture></a>
